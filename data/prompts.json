@@ -9,6 +9,52 @@
   ],
   "items": [
     {
+      "id": "成都雨夜巷子-火锅店的暖光-my1dqp06d9uc",
+      "type": "image",
+      "status": "published",
+      "title": "成都雨夜巷子 · 火锅店的暖光",
+      "category": "城市",
+      "tags": [
+        "城市",
+        "成都",
+        "夜景",
+        "巷子",
+        "烟火气"
+      ],
+      "description": "城市烟火气靠三样：雨后反光、暖光源、蒸汽。行人写成虚化，画面就有了呼吸感，也避开了人脸细节问题。",
+      "prompt": {
+        "primary": "电影感街头摄影，3:2 横构图：雨后成都一条热闹的巷子夜景，小火锅店窗里溢出暖橙色灯光，红灯笼与霓虹招牌倒映在湿润的石板路上，食物摊升起蒸汽，几位撑伞的行人虚化走过，潮湿温馨的氛围，暖色与青色的丰富对比，写实摄影，无可读文字、无水印。",
+        "en": "Cinematic street photograph, 3:2 horizontal composition: a lively Chengdu alley at night after rain, warm orange light spilling from small hotpot restaurant windows, red lanterns and neon signs reflected on wet stone pavement, steam rising from food stalls, a few blurred pedestrians with umbrellas, cozy humid atmosphere, rich warm-and-teal color contrast, photorealistic, no readable text, no watermark.",
+        "negative": "daytime, dull colors, sharp readable signage, watermark"
+      },
+      "generation": {
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "3:2",
+          "style": "电影感街头摄影"
+        },
+        "extra": {}
+      },
+      "media": {
+        "kind": "image",
+        "alt": "成都雨夜巷子 · 火锅店的暖光",
+        "poster": "",
+        "durationSec": null,
+        "src": "assets/uploads/成都雨夜巷子-火锅店的暖光-my1dqp06d9uc.webp",
+        "mime": "image/webp",
+        "width": 1920,
+        "height": 1280
+      },
+      "source": {
+        "name": "拾光提示词库原创",
+        "url": "",
+        "license": ""
+      },
+      "createdAt": "2026-12-24T09:49:16.182Z",
+      "updatedAt": "2026-12-24T09:49:16.182Z",
+      "extra": {}
+    },
+    {
       "id": "无线耳机-深青悬浮广告图-my1dosg943lf",
       "type": "image",
       "status": "published",
