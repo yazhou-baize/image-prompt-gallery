@@ -316,8 +316,17 @@
       dlg.querySelector('[data-act="edit"]').addEventListener("click", function () {
         dlg.close(); openEditor(item);
       });
-      dlg.querySelector('[data-act="delete"]').addEventListener("click", async function () {
-        if (!confirm("确定删除「" + item.title + "」？此操作会提交到仓库，可通过 Git 历史恢复。")) return;
+      var deleteBtn = dlg.querySelector('[data-act="delete"]');
+      deleteBtn.addEventListener("click", async function () {
+        if (deleteBtn.dataset.armed !== "1") {
+          deleteBtn.dataset.armed = "1";
+          deleteBtn.textContent = "再次点击确认删除（可通过 Git 历史恢复）";
+          setTimeout(function () {
+            deleteBtn.dataset.armed = "";
+            deleteBtn.textContent = "删除";
+          }, 4000);
+          return;
+        }
         try {
           await commitChange({ kind: "delete", id: item.id }, null,
             "Delete prompt: " + item.title);
