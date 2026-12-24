@@ -8,6 +8,48 @@
   ],
   "items": [
     {
+      "id": "pending-微信图片-2026-12-24-220542-906-my1mwyx720nw",
+      "type": "image",
+      "status": "draft",
+      "title": "待解析图片 · 12月24日 22:06",
+      "category": "未分类",
+      "tags": [
+        "待解析"
+      ],
+      "description": "",
+      "prompt": {
+        "primary": "（待 Muse 解析图片后生成）",
+        "en": "",
+        "negative": ""
+      },
+      "generation": {
+        "model": "",
+        "params": {},
+        "extra": {}
+      },
+      "media": {
+        "kind": "image",
+        "alt": "待解析图片 · 12月24日 22:06",
+        "poster": "",
+        "durationSec": null,
+        "mime": "image/webp",
+        "width": 941,
+        "height": 1672,
+        "src": "assets/uploads/pending-微信图片-2026-12-24-220542-906-my1mwyx720nw.webp"
+      },
+      "source": {
+        "name": "拾光提示词库原创",
+        "url": "",
+        "license": ""
+      },
+      "createdAt": "2026-12-24T14:06:05.515Z",
+      "updatedAt": "2026-12-24T14:06:05.515Z",
+      "extra": {
+        "pendingAnalysis": true,
+        "originalFilename": "微信图片_2026-12-24_220542_906.png"
+      }
+    },
+    {
       "id": "pending-65a8e41a-ac6c-4c27-8717-34a9aa90-my1llie0ws6c",
       "type": "image",
       "status": "published",
