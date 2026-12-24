@@ -10,26 +10,33 @@
     {
       "id": "pending-微信图片-2026-12-24-220542-906-my1mwyx720nw",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 12月24日 22:06",
-      "category": "未分类",
+      "status": "published",
+      "title": "月冠银蝶 · 古庙晨雾中的伸手邀约",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "民族风",
+        "银饰",
+        "蝴蝶",
+        "古风写真"
       ],
-      "description": "",
+      "description": "前景伸向镜头的手制造强烈的透视与互动感，与清晰的面部形成虚实对比；银色蝴蝶链饰从头冠、颈间一路延伸到腰胯和腿环，把深蓝服饰串成完整的视觉主线，晨雾逆光则为古庙背景增添神秘氛围。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "写实古风民族风人像写真，9:16 竖幅近景构图，人物居中偏右、身体微侧，一只手臂向前伸向镜头，前景手掌略虚化形成强烈透视感：一位成年东亚女性，长直乌黑秀发垂至腰下，几缕发丝被晨风吹起；精致清透妆容，棕色眼眸直视镜头，粉润红唇微张，肌肤白皙细腻带柔光；头戴华丽银色头冠，饰有弯月、立体蝴蝶、花朵与垂落的银链流苏和圆珠，耳戴镶绿松石的银色垂坠耳环；身穿深藏蓝配暗红民族纹样的挂脖式上衣，胸前与颈间点缀银色蝴蝶饰件，肩臂缠绕多层细银链，露出纤细腰腹，多层银色腰链垂挂蝴蝶、红绿宝石吊坠；下身为同色高开衩长裙，裙摆带民族刺绣边与银链流苏，大腿佩戴蝴蝶银色腿环，手腕叠戴多只银手镯；背景是清晨薄雾中的古庙遗迹，青苔石栏、斑驳石墙与飞檐亭阁虚化，左侧阳光穿过树叶形成逆光与光晕，雾气弥漫；电影感柔光、浅景深，银饰、刺绣与肌肤质感细节清晰，无文字、无水印。",
+        "en": "Photorealistic ancient ethnic-style portrait photography, 9:16 vertical close-up composition, subject centered slightly right with her body turned at an angle, one arm reaching forward toward the camera, the foreground hand softly out of focus creating strong perspective: an adult East Asian woman with very long straight jet-black hair falling below her waist, a few strands lifted by the morning breeze; refined luminous makeup, brown eyes gazing directly into the lens, glossy pink-red lips slightly parted, fair delicate skin with a soft glow; wearing an ornate silver headdress crown adorned with a crescent moon, three-dimensional butterflies, flowers, dangling silver chain tassels and round beads, silver drop earrings set with turquoise stones; a deep navy halter top with dark red ethnic patterns, silver butterfly ornaments at the neckline and chest, multiple fine silver chains draped over her shoulders and arms, a slender bare midriff wrapped in layered silver waist chains with butterfly pendants and red and green gemstone drops; a matching high-slit long skirt with ethnic embroidered borders and silver chain tassels, a silver butterfly thigh chain on her leg, stacked silver bangles on her wrist; background is an ancient temple ruin in morning mist, mossy stone railings, weathered stone walls and upturned-eave pavilions softly blurred, sunlight streaming through leaves on the left creating backlight and lens glow, drifting fog; cinematic soft light, shallow depth of field, crisp detail in silver jewelry, embroidery and skin texture, no text, no watermark.",
+        "negative": "blurry face, deformed hands, extra fingers, distorted anatomy, asymmetrical eyes, plastic skin, heavy makeup, harsh flash, flat lighting, cluttered background, modern clothing, cartoon, illustration, text, watermark, logo, low resolution"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "9:16",
+          "style": "写实古风民族风人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 12月24日 22:06",
+        "alt": "月冠银蝶 · 古庙晨雾中的伸手邀约",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -43,9 +50,8 @@
         "license": ""
       },
       "createdAt": "2026-12-24T14:06:05.515Z",
-      "updatedAt": "2026-12-24T14:06:05.515Z",
+      "updatedAt": "2026-12-24T14:17:26.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "微信图片_2026-12-24_220542_906.png"
       }
     },
