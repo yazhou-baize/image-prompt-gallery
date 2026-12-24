@@ -68,3 +68,12 @@ assert.ok(!app.isUploadedPath("https://example.com/x.webp"));
 assert.ok(!app.isUploadedPath("assets/uploads/../prompts.json"));
 
 console.log("全部测试通过 ✔");
+
+// 待解析草稿不新增「未分类」分类
+const pending = app.applyChange(data, { kind: "upsert", item: {
+  id: "pending-1", title: "待解析图片", category: "未分类", type: "image",
+  status: "draft", prompt: { primary: "x" }, media: { src: "assets/uploads/p.webp" },
+  extra: { pendingAnalysis: true }
+}});
+assert.ok(!pending.data.categories.includes("未分类"), "待解析不新增分类");
+console.log("待解析草稿测试通过 ✔");
