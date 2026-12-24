@@ -9,6 +9,52 @@
   ],
   "items": [
     {
+      "id": "川西高山湖-日照金山与倒影-my1dmqzqdaqj",
+      "type": "image",
+      "status": "published",
+      "title": "川西高山湖 · 日照金山与倒影",
+      "category": "风景",
+      "tags": [
+        "风景",
+        "雪山",
+        "湖泊",
+        "日出",
+        "倒影"
+      ],
+      "description": "倒影类风景的关键是写清「镜面般平静的水面」和光线落点（第一缕阳光触及山顶），画面立刻有了时间感。",
+      "prompt": {
+        "primary": "写实风景摄影，3:2 横构图：川西一座静谧的高山湖泊在黎明时分倒映着雪山之巅，第一缕金色阳光触及山顶，薄雾在镜面般平静的水面上漂移，湖岸是深色松林，前景有几块光滑的石头，空气清冽通透，电影感调色，细节丰富，无人物、无文字、无水印。",
+        "en": "Photorealistic landscape photograph, 3:2 horizontal composition: a still alpine lake in western Sichuan at dawn reflecting a snow-capped mountain peak, first golden sunlight touching the summit, thin mist drifting over mirror-calm water, dark pine forest along the shoreline, a few smooth stones in the foreground, clear crisp air, cinematic color grading, rich detail, no people, no text, no watermark.",
+        "negative": "blurry, overexposed, cartoon, watermark, text, people"
+      },
+      "generation": {
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "3:2",
+          "style": "电影感写实"
+        },
+        "extra": {}
+      },
+      "media": {
+        "kind": "image",
+        "alt": "川西高山湖 · 日照金山与倒影",
+        "poster": "",
+        "durationSec": null,
+        "src": "assets/uploads/川西高山湖-日照金山与倒影-my1dmqzqdaqj.webp",
+        "mime": "image/webp",
+        "width": 1920,
+        "height": 1280
+      },
+      "source": {
+        "name": "拾光提示词库原创",
+        "url": "",
+        "license": ""
+      },
+      "createdAt": "2026-12-24T09:46:12.134Z",
+      "updatedAt": "2026-12-24T09:46:12.134Z",
+      "extra": {}
+    },
+    {
       "id": "云端女神-银蓝长发与金饰蓝宝石-my1dkvair2ql",
       "type": "image",
       "status": "published",
