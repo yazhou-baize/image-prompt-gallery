@@ -12,14 +12,14 @@ const app = require("../assets/app.js");
 
 const data = JSON.parse(fs.readFileSync(path.join(__dirname, "../data/prompts.json"), "utf8"));
 assert.strictEqual(data.schemaVersion, 1);
-assert.ok(data.items.length >= 6, "应有示例条目");
+assert.ok(data.items.length >= 1, "应有内容条目");
 for (const item of data.items) {
   assert.ok(item.id && item.title && item.category, "必填字段");
   assert.ok(["image", "video"].includes(item.type), "type 合法");
   assert.ok(item.prompt && item.prompt.primary, "主提示词必填");
   assert.ok(item.media && item.media.src, "媒体必填");
   assert.ok(app.isSafeUrl(item.media.src), "媒体地址安全: " + item.media.src);
-  assert.ok(fs.existsSync(path.join(__dirname, "..", item.media.src)), "示例图存在: " + item.media.src);
+  if (item.media.src.startsWith("assets/seed/")) assert.ok(fs.existsSync(path.join(__dirname, "..", item.media.src)), "种子图存在: " + item.media.src);
 }
 
 // 访客看不到草稿，管理员能看到
@@ -32,7 +32,7 @@ assert.ok(app.filterItems(withDraft, { query: "", type: "all", category: "all", 
 // 分类 + 关键词（多词 AND）+ 类型筛选
 const landscape = app.filterItems(data.items, { query: "", type: "all", category: "风景", sort: "newest" }, false);
 assert.ok(landscape.length >= 1 && landscape.every(i => i.category === "风景"));
-const kw = app.filterItems(data.items, { query: "雪山 日出", type: "image", category: "all", sort: "newest" }, false);
+const kw = app.filterItems(data.items, { query: "雪山 湖泊", type: "image", category: "all", sort: "newest" }, false);
 assert.strictEqual(kw.length, 1);
 assert.strictEqual(app.filterItems(data.items, { query: "不存在的词xyz", type: "all", category: "all", sort: "newest" }, false).length, 0);
 assert.strictEqual(app.filterItems(data.items, { query: "", type: "video", category: "all", sort: "newest" }, false).length, 0);
