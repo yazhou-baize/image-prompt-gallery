@@ -9,6 +9,52 @@
   ],
   "items": [
     {
+      "id": "四川火锅俯拍-红油翻滚-my1dsk26m8pl",
+      "type": "image",
+      "status": "published",
+      "title": "四川火锅俯拍 · 红油翻滚",
+      "category": "美食",
+      "tags": [
+        "美食",
+        "火锅",
+        "俯拍",
+        "川菜",
+        "食欲感"
+      ],
+      "description": "美食俯拍先定中心锅，再列配菜清单，最后加一个动作（筷子夹肉），静态摆盘立刻有了食欲和故事。",
+      "prompt": {
+        "primary": "美食杂志俯拍摄影，4:3 构图：一锅红油翻滚的四川火锅位于深色木桌中央，周围整齐摆着小盘的牛肉片、绿叶菜、菌菇、豆腐和莲藕，筷子从汤里夹起一片牛肉，淡淡蒸汽升起，暖色定向光，油润诱人的质感，写实摄影，无文字、无水印。",
+        "en": "Overhead food magazine photograph, 4:3 composition: a bubbling Sichuan hotpot with red chili oil broth at the center of a dark wooden table, surrounded by neatly arranged small plates of sliced beef, leafy greens, mushrooms, tofu and lotus root, chopsticks lifting a slice of beef from the broth, gentle steam, warm directional light, appetizing glossy textures, photorealistic, no text, no watermark.",
+        "negative": "cold food, dull colors, messy plating, watermark, text"
+      },
+      "generation": {
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "4:3",
+          "style": "美食杂志摄影"
+        },
+        "extra": {}
+      },
+      "media": {
+        "kind": "image",
+        "alt": "四川火锅俯拍 · 红油翻滚",
+        "poster": "",
+        "durationSec": null,
+        "src": "assets/uploads/四川火锅俯拍-红油翻滚-my1dsk26m8pl.webp",
+        "mime": "image/webp",
+        "width": 1792,
+        "height": 1344
+      },
+      "source": {
+        "name": "拾光提示词库原创",
+        "url": "",
+        "license": ""
+      },
+      "createdAt": "2026-12-24T09:50:43.086Z",
+      "updatedAt": "2026-12-24T09:50:43.086Z",
+      "extra": {}
+    },
+    {
       "id": "成都雨夜巷子-火锅店的暖光-my1dqp06d9uc",
       "type": "image",
       "status": "published",
