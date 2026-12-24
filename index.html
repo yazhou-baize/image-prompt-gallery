@@ -21,8 +21,8 @@
       </a>
       <div class="header-actions">
         <span id="admin-status" class="admin-status" hidden></span>
-        <button id="admin-button" class="btn btn-ghost" type="button">管理员</button>
-        <button id="add-button" class="btn btn-primary" type="button" hidden>＋ 新增提示词</button>
+        <button id="admin-button" class="btn btn-ghost" type="button" hidden>管理员</button>
+        <button id="add-button" class="btn btn-primary" type="button" hidden>＋ 上传图片</button>
       </div>
     </div>
   </header>
@@ -114,6 +114,15 @@
     <h2 id="editor-title">新增提示词</h2>
     <form id="editor-form">
       <input id="field-id" type="hidden">
+      <div id="editor-quick" hidden>
+        <label class="dropzone" id="quick-dropzone">
+          <span class="dropzone-title">点击选择图片，或把图片拖到这里</span>
+          <span class="muted small">支持一次多张。标题、分类、标签和中英文提示词都由 Muse 解析图片后自动生成并发布，你什么都不用填。</span>
+          <input id="quick-file" type="file" accept="image/jpeg,image/png,image/webp,image/gif,image/avif" multiple hidden>
+        </label>
+        <div id="quick-previews" class="quick-previews"></div>
+      </div>
+      <div id="editor-full">
       <div class="form-grid">
         <label>标题 *
           <input id="field-title" required maxlength="120" placeholder="例如：雪山日出 · 电影感风景">
@@ -183,6 +192,7 @@
       <label>说明（可选）
         <textarea id="field-description" rows="3" placeholder="这条提示词适合什么场景、有什么技巧"></textarea>
       </label>
+      </div>
       <p id="editor-error" class="form-error" role="alert" hidden></p>
       <p id="editor-progress" class="muted" role="status" hidden></p>
       <div class="form-actions">
