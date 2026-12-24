@@ -82,7 +82,8 @@
       } else {
         next.items.unshift(change.item);
       }
-      if (change.item.category && next.categories.indexOf(change.item.category) === -1) {
+      if (change.item.category && !(change.item.extra && change.item.extra.pendingAnalysis) &&
+          next.categories.indexOf(change.item.category) === -1) {
         next.categories.push(change.item.category);
       }
     }
@@ -148,6 +149,10 @@
     renderAll();
     var m = location.hash.match(/^#item\/(.+)$/);
     if (m) openDetail(decodeURIComponent(m[1]));
+    if (location.hash === "#admin" && !isAdmin()) {
+      $("admin-error").hidden = true;
+      $("admin-dialog").showModal();
+    }
   }
 
   function visibleItems() { return filterItems(state.items, state.filters, isAdmin()); }
@@ -332,8 +337,11 @@
   }
 
   /* ---------- 管理员登录 ---------- */
+  function adminEntryVisible() { return isAdmin() || location.hash === "#admin"; }
+
   function renderAdminChrome() {
     var admin = isAdmin();
+    $("admin-button").hidden = !adminEntryVisible();
     $("add-button").hidden = !admin;
     $("admin-status").hidden = !admin;
     $("admin-status").textContent = admin ? "管理中：" + state.admin.login : "";
@@ -458,7 +466,16 @@
 
   function openEditor(item) {
     state.editingId = item ? item.id : "";
-    $("editor-title").textContent = item ? "编辑提示词" : "新增提示词";
+    var quick = !item;
+    $("editor-quick").hidden = !quick;
+    $("editor-full").hidden = quick;
+    $("quick-file").value = "";
+    $("quick-previews").innerHTML = "";
+    ["field-title", "field-category", "field-prompt"].forEach(function (id) {
+      $(id).required = !quick;
+    });
+    $("editor-submit").textContent = quick ? "上传并提交解析" : "保存并发布到仓库";
+    $("editor-title").textContent = item ? "编辑提示词" : "上传图片";
     $("editor-error").hidden = true;
     $("editor-progress").hidden = true;
     var p = (item && item.prompt) || {}, g = (item && item.generation) || {},
@@ -533,12 +550,60 @@
     });
   }
 
+  /* 快速上传：只传图片，生成待解析草稿，Muse 解析后补全并发布 */
+  async function submitQuickUpload(errorEl, progressEl, submitBtn) {
+    var files = Array.prototype.slice.call($("quick-file").files || []);
+    if (!files.length) {
+      errorEl.textContent = "请先选择至少一张图片。"; errorEl.hidden = false; return;
+    }
+    submitBtn.disabled = true;
+    try {
+      for (var n = 0; n < files.length; n++) {
+        var file = files[n];
+        progressEl.textContent = "正在上传第 " + (n + 1) + " / " + files.length + " 张…";
+        progressEl.hidden = false;
+        var processed = await processImageFile(file);
+        var now = new Date();
+        var stamp = (now.getMonth() + 1) + "月" + now.getDate() + "日 " +
+          String(now.getHours()).padStart(2, "0") + ":" + String(now.getMinutes()).padStart(2, "0");
+        var title = "待解析图片 · " + stamp + (files.length > 1 ? "（" + (n + 1) + "）" : "");
+        var item = {
+          id: makeId("pending-" + file.name.replace(/\.[^.]+$/, "")),
+          type: "image", status: "draft", title: title,
+          category: "未分类", tags: ["待解析"], description: "",
+          prompt: { primary: "（待 Muse 解析图片后生成）", en: "", negative: "" },
+          generation: { model: "", params: {}, extra: {} },
+          media: { kind: "image", alt: title, poster: "", durationSec: null,
+                   mime: processed.mime, width: processed.width, height: processed.height },
+          source: { name: "拾光提示词库原创", url: "", license: "" },
+          createdAt: now.toISOString(), updatedAt: now.toISOString(),
+          extra: { pendingAnalysis: true, originalFilename: file.name }
+        };
+        var path = CONFIG.uploadDir + "/" + item.id + "." + processed.ext;
+        item.media.src = path;
+        await commitChange({ kind: "upsert", item: item },
+          { path: path, base64: processed.base64 },
+          "Upload image pending analysis: " + file.name);
+      }
+      $("editor-dialog").close();
+      toast("已上传 " + files.length + " 张，Muse 解析完成后会自动发布");
+      await refreshAfterWrite();
+    } catch (e) {
+      errorEl.textContent = "上传失败：" + e.message;
+      errorEl.hidden = false;
+    } finally {
+      submitBtn.disabled = false;
+      progressEl.hidden = true;
+    }
+  }
+
   async function submitEditor(ev) {
     ev.preventDefault();
     var errorEl = $("editor-error"), progressEl = $("editor-progress"),
         submitBtn = $("editor-submit");
     errorEl.hidden = true;
     var existing = state.items.filter(function (i) { return i.id === state.editingId; })[0];
+    if (!existing) { await submitQuickUpload(errorEl, progressEl, submitBtn); return; }
     var type = $("field-type").value;
     var title = $("field-title").value.trim();
     var now = new Date().toISOString();
@@ -680,6 +745,35 @@
       if (file) { preview.src = URL.createObjectURL(file); preview.hidden = false; }
     });
     $("editor-form").addEventListener("submit", submitEditor);
+    $("quick-file").addEventListener("change", function (ev) {
+      var box = $("quick-previews"); box.innerHTML = "";
+      Array.prototype.forEach.call(ev.target.files || [], function (file) {
+        var img = document.createElement("img");
+        img.src = URL.createObjectURL(file); img.alt = file.name;
+        box.appendChild(img);
+      });
+    });
+    var dz = $("quick-dropzone");
+    ["dragover", "dragenter"].forEach(function (name) {
+      dz.addEventListener(name, function (ev) { ev.preventDefault(); dz.classList.add("drag-over"); });
+    });
+    ["dragleave", "drop"].forEach(function (name) {
+      dz.addEventListener(name, function (ev) { ev.preventDefault(); dz.classList.remove("drag-over"); });
+    });
+    dz.addEventListener("drop", function (ev) {
+      var files = ev.dataTransfer && ev.dataTransfer.files;
+      if (files && files.length) {
+        $("quick-file").files = files;
+        $("quick-file").dispatchEvent(new Event("change"));
+      }
+    });
+    window.addEventListener("hashchange", function () {
+      renderAdminChrome();
+      if (location.hash === "#admin" && !isAdmin() && !$("admin-dialog").open) {
+        $("admin-error").hidden = true;
+        $("admin-dialog").showModal();
+      }
+    });
 
     // 刷新页面后，若 sessionStorage 里还有令牌，静默恢复管理模式
     var restore = state.admin.token
