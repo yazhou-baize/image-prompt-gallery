@@ -10,26 +10,33 @@
     {
       "id": "pending-65a8e41a-ac6c-4c27-8717-34a9aa90-my1llie0ws6c",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 12月24日 21:29",
-      "category": "未分类",
+      "status": "published",
+      "title": "暖灯自拍 · 米白针织与蓬松盘发",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "居家自拍",
+        "暖光",
+        "针织衫",
+        "盘发"
       ],
-      "description": "",
+      "description": "全图以台灯的暖黄光为基调，米白针织、奶油色沙发与墙面同属一个暖色系，只用窗外深蓝夜色和绿植作冷色平衡；蓬松碎发与微湿的发丝打破精致妆容的距离感，营造刚洗完澡的居家松弛感。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "写实居家自拍人像，1:1 方幅近景自拍构图，镜头略高于视线、人物微微侧头看向镜头：一位成年东亚女性，乌黑头发随意挽成蓬松凌乱的低盘发，额前与耳侧垂落细碎碎发，几缕发丝微湿贴在脸颊旁；浓眉、棕色眼睛、自然裸妆，水润红唇微微张开露齿浅笑，肌肤细腻通透带柔光；身穿米白色细罗纹针织长袖上衣，宽松 V 领露出锁骨，一只手臂向前伸出自拍、前景手臂略虚化；背景是夜晚温馨的客厅，左侧一盏亮着暖黄光的台灯，奶油色布艺沙发与针织毯、抱枕，墙上挂抽象装饰画，右侧窗外是深蓝夜色与远处城市灯火的虚化光斑，窗边绿植与白色小花瓶；整体暖黄氛围光、柔和阴影、浅景深，手机自拍的真实质感，皮肤与针织纹理细节清晰，无文字、无水印。",
+        "en": "Photorealistic cozy at-home selfie portrait, 1:1 square close-up selfie composition, camera slightly above eye level, subject tilting her head gently toward the lens: an adult East Asian woman with jet-black hair loosely gathered into a voluminous messy low bun, wispy baby hairs framing her forehead and ears, a few slightly damp strands clinging to her cheeks; defined brows, brown eyes, natural no-makeup makeup, glossy red lips slightly parted in a soft toothy smile, luminous delicate skin with a gentle glow; wearing a cream-white fine ribbed knit long-sleeve top with a relaxed V-neckline showing her collarbones, one arm extended forward holding the camera, the foreground arm softly out of focus; background is a warm living room at night, a table lamp glowing warm amber on the left, a cream fabric sofa with a knitted throw and cushions, an abstract framed artwork on the wall, deep blue night outside the window on the right with blurred city lights bokeh, a green potted plant and a small white vase by the window; overall warm amber ambient light, soft shadows, shallow depth of field, authentic smartphone selfie texture, crisp skin and knit fabric detail, no text, no watermark.",
+        "negative": "blurry, deformed hands, extra fingers, distorted face, asymmetrical eyes, plastic skin, heavy makeup, harsh flash, cold white light, messy cluttered background, oversaturated colors, cartoon, illustration, text, watermark, logo, low resolution"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "1:1",
+          "style": "写实居家自拍人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 12月24日 21:29",
+        "alt": "暖灯自拍 · 米白针织与蓬松盘发",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -43,9 +50,8 @@
         "license": ""
       },
       "createdAt": "2026-12-24T13:29:11.255Z",
-      "updatedAt": "2026-12-24T13:29:11.255Z",
+      "updatedAt": "2026-12-24T13:29:58.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "65a8e41a-ac6c-4c27-8717-34a9aa906dce.webp"
       }
     },
