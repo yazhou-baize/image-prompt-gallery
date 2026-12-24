@@ -10,26 +10,33 @@
     {
       "id": "pending-har-nz6agaagvtm-my1j7ryvtlzm",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 12月24日 20:22",
-      "category": "未分类",
+      "status": "published",
+      "title": "红月九尾 · 粉发狐娘与牡丹",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "九尾狐",
+        "粉发",
+        "红月",
+        "牡丹"
       ],
-      "description": "",
+      "description": "粉发、粉尾与薄纱同属一个粉色系，再用右上角的血红满月和左下深红牡丹压出对比；蓝宝石蝴蝶与发光小蝴蝶是冷色点缀，避免画面只剩一片粉。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "梦幻奇幻人像插画，9:16 竖幅全身坐姿构图：一位成年东亚女性化身九尾狐，粉色长卷发披散，头顶一对毛茸茸的粉白狐耳，蓝眼睛、粉色眼影与水润红唇，额间垂一颗红色水滴宝石，耳侧缀蓝宝石蝴蝶发饰与流苏耳坠；身后展开多条蓬松的粉白色狐尾，如花瓣般环绕人物；她身穿珠光粉紫色半透明薄纱长裙，露肩宽袖、细吊带，胸前饰金色蝴蝶与蓝宝石吊坠链饰，一手轻抚颈边项链，一手搭在膝上，双腿交叠侧坐；右上角一轮发光的血红满月，深黑夜空，一只发光的蓝色蝴蝶飞向月亮；前景环绕盛开的深红与粉色牡丹，左下有一只金色发光蝴蝶，空中飘落红色花瓣；柔和月光与红色月晕交织，肌肤细腻、发丝与尾毛根根分明，唯美精致的二次元写实融合画风，无文字、无水印。",
+        "en": "Dreamy fantasy portrait illustration, 9:16 vertical full-body seated composition: an adult East Asian woman as a nine-tailed fox spirit, long wavy pink hair cascading over her shoulders, a pair of fluffy pink-and-white fox ears, blue eyes, pink eyeshadow and glossy red lips, a red teardrop gemstone on her forehead, sapphire butterfly hair ornaments and tassel earrings; multiple voluminous fluffy pink-white fox tails fanning out behind her like petals; she wears an iridescent pink-lavender sheer chiffon gown with off-shoulder flowing sleeves and thin straps, a gold butterfly brooch with a blue gemstone and dangling chains at her chest, one hand lightly touching her necklace, the other resting on her knee, legs crossed as she sits sideways; a glowing blood-red full moon in the upper right against a deep black night sky, a luminous blue butterfly flying toward the moon; lush deep-red and pink peonies framing the foreground, a glowing golden butterfly at lower left, red petals drifting in the air; soft moonlight blended with a red lunar glow, delicate skin, finely detailed hair and tail fur, exquisite semi-realistic anime style, no text, no watermark.",
+        "negative": "blurry, deformed hands, extra fingers, distorted face, asymmetrical eyes, extra ears, missing fox ears, dull fur, messy tails, harsh shadows, oversaturated colors, cluttered background, plastic skin, text, watermark, logo, low resolution"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "9:16",
+          "style": "梦幻奇幻人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 12月24日 20:22",
+        "alt": "红月九尾 · 粉发狐娘与牡丹",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -43,9 +50,8 @@
         "license": ""
       },
       "createdAt": "2026-12-24T12:22:31.255Z",
-      "updatedAt": "2026-12-24T12:22:31.255Z",
+      "updatedAt": "2026-12-24T12:24:38.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "HaR_nz6agAAGvTM.jpeg"
       }
     },
