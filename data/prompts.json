@@ -10,26 +10,33 @@
     {
       "id": "pending-locmodel-1797518594568-1-my1ew1o7652h",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 12月24日 18:21",
-      "category": "未分类",
+      "status": "published",
+      "title": "月下银发 · 蝴蝶与花钿",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "古风",
+        "银发",
+        "月夜",
+        "蝴蝶"
       ],
-      "description": "",
+      "description": "深蓝夜色与银白发色形成强对比，满月只放在右上角作氛围锚点；红色花钿和宝石是全图唯一的暖色点缀，冷艳感立刻立住。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "奇幻古风人像摄影，4:7 竖幅半身构图：一位银白色长发盘成高髻的年轻东亚女性，垂眸看向指尖停着的一只半透明珍珠光蝴蝶；发髻缀满珍珠光花朵、红宝石与金色流苏发饰，额间一朵红色花钿，眼下绘细小红色花枝纹，红唇；她身穿银色缎面抹胸礼服与淡紫透明披纱，肩头饰珍珠光花朵与蝴蝶，衣身有金色藤蔓与红宝石刺绣；右上角一轮明亮满月，深蓝紫夜色背景，冷色月光勾勒发丝轮廓，细腻写实，梦幻清冷，无文字、无水印。",
+        "en": "Fantasy Chinese-inspired portrait photography, 4:7 vertical half-body composition: a young East Asian woman with silver-white hair swept into a high bun, gazing down at a translucent pearlescent butterfly resting on her fingertip; her hair is adorned with pearlescent flowers, red gemstones and gold tassel ornaments, a red floral huadian on her forehead, tiny red floral branch patterns beneath her eyes, red lips; she wears a silver satin strapless gown with a sheer lavender drape, pearlescent floral and butterfly ornaments on her shoulder, gold vine embroidery with red gemstones on the bodice; a bright full moon in the upper right, deep blue-violet night background, cool moonlight rimming her hair, finely detailed and photorealistic, dreamy and aloof, no text, no watermark.",
+        "negative": "blurry, deformed hands, extra fingers, distorted face, asymmetrical eyes, harsh shadows, oversaturated colors, messy background, plastic skin, text, watermark, logo, low resolution"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "4:7",
+          "style": "奇幻古风人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 12月24日 18:21",
+        "alt": "月下银发 · 蝴蝶与花钿",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -43,35 +50,41 @@
         "license": ""
       },
       "createdAt": "2026-12-24T10:21:25.495Z",
-      "updatedAt": "2026-12-24T10:21:25.495Z",
+      "updatedAt": "2026-12-24T10:22:34.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "LocModel_1797518594568_1.png"
       }
     },
     {
       "id": "pending-locmodel-1797518253330-1-my1eu6pzr9u5",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 12月24日 18:19",
-      "category": "未分类",
+      "status": "published",
+      "title": "桃蓝唐风 · 珍珠花钿妆",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "唐风",
+        "汉服",
+        "珍珠",
+        "花钿"
       ],
-      "description": "",
+      "description": "蜜桃粉与浅蓝的撞色是唐风少女感的关键，珍珠项链和流苏发饰把华丽感拉满；背景梳妆镜与头顶光晕则补上闺阁氛围。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "唐风古装人像摄影，4:7 竖幅半身构图：一位年轻东亚女性乌黑长发盘成双环高髻，缀粉蓝花朵、蝴蝶与珍珠流苏发饰，额间小巧彩色花钿，粉色眼影与腮红，红唇，抬眸看向镜头；她身穿蜜桃粉与浅蓝配色的唐风汉服，胸前抹胸绣蓝粉卷草纹并缀蓝宝石，透明纱质大袖与浅蓝披帛随动作飘起，腰间系粉蓝丝带与流苏，颈戴多层珍珠项链；室内梳妆台背景有圆形铜镜与首饰，头顶一圈柔和金色光晕，暖色柔光，纱料透光，华丽甜美，写实细腻，无文字、无水印。",
+        "en": "Tang-dynasty style portrait photography, 4:7 vertical half-body composition: a young East Asian woman with black hair in an elaborate double-loop high bun, adorned with pink and blue flowers, butterflies and pearl tassel hairpins, a small colorful huadian on her forehead, pink eyeshadow and blush, red lips, looking up at the camera; she wears a peach-pink and pale blue Tang-style hanfu, an embroidered bodice with blue-pink scrollwork and blue gemstones, sheer wide sleeves and a pale blue shawl billowing with her movement, pink-blue ribbons and a tassel at the waist, layered pearl necklaces; an indoor vanity background with a round bronze mirror and jewelry, a soft golden halo above her head, warm diffused light, translucent gauze, ornate and sweet, photorealistic detail, no text, no watermark.",
+        "negative": "blurry, deformed hands, extra fingers, distorted face, asymmetrical eyes, harsh shadows, oversaturated colors, messy background, plastic skin, text, watermark, logo, low resolution"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "4:7",
+          "style": "唐风古装人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 12月24日 18:19",
+        "alt": "桃蓝唐风 · 珍珠花钿妆",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -85,35 +98,41 @@
         "license": ""
       },
       "createdAt": "2026-12-24T10:19:58.727Z",
-      "updatedAt": "2026-12-24T10:19:58.727Z",
+      "updatedAt": "2026-12-24T10:22:34.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "LocModel_1797518253330_1.png"
       }
     },
     {
       "id": "pending-locmodel-1797519156750-1-my1essklq11n",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 12月24日 18:18（1）",
-      "category": "未分类",
+      "status": "published",
+      "title": "樱下白衣 · 薄雾春风",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "古风",
+        "白衣",
+        "樱花",
+        "春日"
       ],
-      "description": "",
+      "description": "全图只用白、粉、雾灰三色，留白和薄雾把仙气做足；回眸侧身加被风扬起的长发与裙摆，静态画面也有了春风的方向。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "清新古风人像摄影，4:7 竖幅全身偏构图：一位年轻东亚女性站在樱花树下侧身回眸，乌黑长发半束垂至腰际，被春风扬起；她身穿纯白宽袖薄纱汉服长裙，衣料轻盈透光，裙摆与披纱随风飘动；前景与头顶是粉色樱花枝，脚边散着粉白与紫色小花，背景薄雾弥漫、粉灰色虚化，柔和春日逆光勾勒发丝与纱裙边缘，浅景深，清冷出尘，写实细腻，无文字、无水印。",
+        "en": "Fresh Chinese-inspired portrait photography, 4:7 vertical composition: a young East Asian woman standing beneath cherry blossom trees, turned sideways and glancing back over her shoulder, long black hair half tied and flowing to her waist, lifted by a spring breeze; she wears a pure white wide-sleeved sheer gauze hanfu gown, light translucent fabric, skirt and drape billowing in the wind; pink cherry blossom branches frame the foreground and top of the image, small pink, white and purple flowers at her feet, misty pink-grey blurred background, soft spring backlight tracing her hair and the edges of the gauze, shallow depth of field, serene and ethereal, photorealistic detail, no text, no watermark.",
+        "negative": "blurry, deformed hands, extra fingers, distorted face, asymmetrical eyes, harsh shadows, oversaturated colors, messy background, plastic skin, text, watermark, logo, low resolution"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "4:7",
+          "style": "清新古风人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 12月24日 18:18（1）",
+        "alt": "樱下白衣 · 薄雾春风",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -127,35 +146,41 @@
         "license": ""
       },
       "createdAt": "2026-12-24T10:18:53.733Z",
-      "updatedAt": "2026-12-24T10:18:53.733Z",
+      "updatedAt": "2026-12-24T10:22:34.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "LocModel_1797519156750_1.png"
       }
     },
     {
       "id": "pending-locmodel-1797734543679-1-my1eqoubmelr",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 12月24日 18:17",
-      "category": "未分类",
+      "status": "published",
+      "title": "紫纱轻拂 · 古风刺绣人像",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "古风",
+        "紫纱",
+        "刺绣",
+        "柔光"
       ],
-      "description": "",
+      "description": "同色系淡紫薄纱把头纱、披帛与裙装连成一片，靠金边和粉色刺绣提亮层次；风吹起的发丝与飘落的白色花瓣让静态半身像有了流动感。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "写实古风人像摄影，4:7 竖幅半身构图：一位年轻东亚女性侧身回望镜头，乌黑长发被微风吹起，几缕发丝轻掠面颊；头顶覆着淡紫色透明薄纱头纱，边缘缀细金边，一只手轻扶头纱，另一只手拢住身前纱料；她身穿薰衣草紫露肩古风纱裙，胸前有粉色牡丹与浅蓝枝叶刺绣、珍珠滚边，肩部披帛绣银白花叶纹，佩戴银白花形珍珠流苏耳坠；空中飘着细小白色花瓣，背景是灰绿色户外虚化景色，柔和阴天散射光，浅景深，皮肤细腻通透，纱料透光且层次分明，清冷温柔的氛围，无文字、无水印。",
+        "en": "Photorealistic Chinese-inspired portrait photography, 4:7 vertical half-body composition: a young East Asian woman turned sideways and looking back at the camera, long black hair lifted by a gentle breeze with a few strands drifting across her cheek; a sheer lavender veil with fine gold trim drapes over her head, one hand lightly holding the veil and the other gathering the gauze in front of her; she wears an off-shoulder lavender gauze gown with pink peony and pale blue leaf embroidery and pearl trim across the bodice, silver-white floral embroidery on the shoulder drape, and silver-white floral pearl tassel earrings; tiny white petals float in the air, softly blurred grey-green outdoor background, gentle overcast diffused light, shallow depth of field, luminous delicate skin, translucent layered gauze, cool and tender mood, no text, no watermark.",
+        "negative": "blurry, deformed hands, extra fingers, distorted face, asymmetrical eyes, harsh shadows, oversaturated colors, messy background, plastic skin, text, watermark, logo, low resolution"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "4:7",
+          "style": "柔光写实古风人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 12月24日 18:17",
+        "alt": "紫纱轻拂 · 古风刺绣人像",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -169,9 +194,8 @@
         "license": ""
       },
       "createdAt": "2026-12-24T10:17:15.587Z",
-      "updatedAt": "2026-12-24T10:17:15.587Z",
+      "updatedAt": "2026-12-24T10:22:34.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "LocModel_1797734543679_1.png"
       }
     },
