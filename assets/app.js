@@ -212,7 +212,11 @@
       if (src) return '<video muted playsinline preload="metadata" src="' + escapeHtml(src) + '"></video>';
       return "";
     }
-    return src ? '<img loading="lazy" src="' + escapeHtml(src) + '" alt="' + escapeHtml(media.alt || item.title) + '">' : "";
+    if (!src) return "";
+    var dims = (media.width > 0 && media.height > 0)
+      ? ' width="' + media.width + '" height="' + media.height + '"' : "";
+    return '<img loading="lazy"' + dims + ' src="' + escapeHtml(src) +
+      '" alt="' + escapeHtml(media.alt || item.title) + '">';
   }
 
   function renderGallery() {
@@ -235,26 +239,13 @@
       }).join("");
       card.innerHTML =
         '<div class="card-media">' + mediaHtml(item, false) +
-          '<span class="badge">' + escapeHtml(item.category || "未分类") + "</span>" +
-          '<span class="badge badge-type">' + (item.type === "video" ? "视频" : "图片") + "</span>" +
-          (item.status === "draft" ? '<span class="badge badge-draft" style="top:44px">草稿</span>' : "") +
+          (item.type === "video" ? '<span class="badge badge-type">视频</span>' : "") +
+          (item.status === "draft" ? '<span class="badge badge-draft">草稿</span>' : "") +
+          '<span class="card-hint">点击查看提示词</span>' +
         "</div>" +
         '<div class="card-body"><h2>' + escapeHtml(item.title) + "</h2>" +
-          '<p class="prompt-excerpt">' + escapeHtml((item.prompt || {}).primary || "") + "</p>" +
-          '<div class="tags">' + tags + "</div></div>" +
-        '<div class="card-actions">' +
-          '<button class="btn" type="button" data-act="copy">复制提示词</button>' +
-          '<button class="btn" type="button" data-act="detail">查看详情</button>' +
-        "</div>";
-      card.addEventListener("click", function (ev) {
-        var act = ev.target.closest("[data-act]");
-        if (act && act.dataset.act === "copy") {
-          ev.stopPropagation();
-          copyText((item.prompt || {}).primary || "", "主提示词");
-          return;
-        }
-        openDetail(item.id);
-      });
+          '<div class="tags">' + tags + "</div></div>";
+      card.addEventListener("click", function () { openDetail(item.id); });
       card.addEventListener("keydown", function (ev) {
         if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); openDetail(item.id); }
       });
