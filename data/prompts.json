@@ -8,6 +8,48 @@
   ],
   "items": [
     {
+      "id": "pending-locmodel-1797518594568-1-my1ew1o7652h",
+      "type": "image",
+      "status": "draft",
+      "title": "待解析图片 · 12月24日 18:21",
+      "category": "未分类",
+      "tags": [
+        "待解析"
+      ],
+      "description": "",
+      "prompt": {
+        "primary": "（待 Muse 解析图片后生成）",
+        "en": "",
+        "negative": ""
+      },
+      "generation": {
+        "model": "",
+        "params": {},
+        "extra": {}
+      },
+      "media": {
+        "kind": "image",
+        "alt": "待解析图片 · 12月24日 18:21",
+        "poster": "",
+        "durationSec": null,
+        "mime": "image/webp",
+        "width": 768,
+        "height": 1344,
+        "src": "assets/uploads/pending-locmodel-1797518594568-1-my1ew1o7652h.webp"
+      },
+      "source": {
+        "name": "拾光提示词库原创",
+        "url": "",
+        "license": ""
+      },
+      "createdAt": "2026-12-24T10:21:25.495Z",
+      "updatedAt": "2026-12-24T10:21:25.495Z",
+      "extra": {
+        "pendingAnalysis": true,
+        "originalFilename": "LocModel_1797518594568_1.png"
+      }
+    },
+    {
       "id": "pending-locmodel-1797518253330-1-my1eu6pzr9u5",
       "type": "image",
       "status": "draft",
