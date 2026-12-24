@@ -9,6 +9,52 @@
   ],
   "items": [
     {
+      "id": "无线耳机-深青悬浮广告图-my1dosg943lf",
+      "type": "image",
+      "status": "published",
+      "title": "无线耳机 · 深青悬浮广告图",
+      "category": "产品",
+      "tags": [
+        "产品",
+        "耳机",
+        "广告",
+        "悬浮",
+        "防水"
+      ],
+      "description": "用「悬浮水珠暗示防水」把卖点变成画面元素，比直接写参数更高级；背景只留一种深色，产品立刻跳出来。",
+      "prompt": {
+        "primary": "高端产品广告摄影，方形构图：哑光黑色无线耳机与打开的充电盒以动感角度悬浮在深青色渐变背景前，柔和的棚拍轮廓光，光洁表面上有细腻反光，空中悬浮着细小水珠暗示防水性能，极简高级科技美学，大量留白，极致锐利，无文字、无标志、无水印。",
+        "en": "Premium product advertising photograph, square composition: matte black wireless earbuds and their open charging case floating at a dynamic angle against a deep teal gradient background, soft studio rim lighting, subtle reflections on glossy surfaces, fine water droplets suspended in the air suggesting water resistance, minimalist luxury tech aesthetic, generous negative space, ultra sharp, no text, no logo, no watermark.",
+        "negative": "cluttered background, distorted product, logo, text, watermark"
+      },
+      "generation": {
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "1:1",
+          "style": "科技广告棚拍"
+        },
+        "extra": {}
+      },
+      "media": {
+        "kind": "image",
+        "alt": "无线耳机 · 深青悬浮广告图",
+        "poster": "",
+        "durationSec": null,
+        "src": "assets/uploads/无线耳机-深青悬浮广告图-my1dosg943lf.webp",
+        "mime": "image/webp",
+        "width": 1600,
+        "height": 1600
+      },
+      "source": {
+        "name": "拾光提示词库原创",
+        "url": "",
+        "license": ""
+      },
+      "createdAt": "2026-12-24T09:47:47.337Z",
+      "updatedAt": "2026-12-24T09:47:47.337Z",
+      "extra": {}
+    },
+    {
       "id": "川西高山湖-日照金山与倒影-my1dmqzqdaqj",
       "type": "image",
       "status": "published",
