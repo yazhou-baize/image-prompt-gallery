@@ -10,26 +10,33 @@
     {
       "id": "pending-locmodel-1798123256923-1-my2dw1j130e4",
       "type": "image",
-      "status": "draft",
-      "title": "待解析图片 · 12月25日 10:41",
-      "category": "未分类",
+      "status": "published",
+      "title": "银发翠冠 · 红木榻上窗影舒展",
+      "category": "人像",
       "tags": [
-        "待解析"
+        "人像",
+        "银发",
+        "古风",
+        "翠玉银饰",
+        "室内写真"
       ],
-      "description": "",
+      "description": "横幅构图让斜倚的身姿与高高舒展的长腿形成醒目的对角线，银白服饰与翠绿宝石在深红木榻上形成冷暖对比；窗棂投影和暖黄灯笼一明一暗，把古阁室内拍出层次分明的光影感。",
       "prompt": {
-        "primary": "（待 Muse 解析图片后生成）",
-        "en": "",
-        "negative": ""
+        "primary": "半写实国风3D人像写真，7:4横幅全身构图，人物斜倚在画面右侧的深红色雕花红木榻上，身体舒展、一条长腿高高抬起伸向左上方，另一条腿屈起，赤足，姿态优雅放松：一位成年东亚女性，及腰银白色长发半挽半披，几缕碎发垂落肩前；精致清透妆容，眉心一点小痣，灰蓝眼眸直视镜头，红唇微抿，肌肤白皙细腻带柔光；头戴银色镂空发冠，饰有翠绿色宝石与尖叶造型，额前垂小坠，耳戴细银坠；身穿银白缎面配薄荷绿飘带的挂脖式短上衣，胸前与腰侧点缀翠绿宝石银饰，露出纤细腰腹，下身为同色银白缎面短裙与垂落的半透明纱质长飘带，上臂佩戴翠玉银色臂环，单侧透纱长袖垂至手腕；背景是中式古阁室内，深红雕花木屏风与格栅木窗，午后阳光透过窗棂在墙面投下清晰的几何光影，右侧小几上放青瓷花瓶插白花与一盏暖黄纸灯笼，窗边垂绿叶；电影感柔光、浅景深，缎面、银饰、木雕与肌肤质感细节清晰，银白与翠绿、深红形成鲜明色彩对比，无文字、无水印。",
+        "en": "Semi-realistic Chinese-style 3D portrait photography, 7:4 horizontal full-body composition, the subject reclining on a deep-red carved rosewood daybed on the right side of the frame, body relaxed and stretched out, one long leg raised high toward the upper left, the other leg bent, bare feet, an elegant languid pose: an adult East Asian woman with waist-length silver-white hair half pinned up and half flowing down, a few loose strands over her shoulders; refined luminous makeup, a tiny beauty mark between her brows, grey-blue eyes gazing directly into the lens, red lips softly closed, fair delicate skin with a soft glow; wearing an openwork silver hair crown adorned with emerald-green gemstones and pointed leaf motifs, a small pendant on her forehead, fine silver drop earrings; a silver-white satin halter crop top with mint-green ribbons, emerald gemstone silver ornaments at the chest and waist, a slender bare midriff, a matching silver-white satin short skirt with long translucent gauze streamers draping down, an emerald silver armband on her upper arm, one sheer gauze sleeve falling to her wrist; background is a traditional Chinese chamber interior with deep-red carved wooden screens and lattice windows, afternoon sunlight casting crisp geometric lattice shadows on the wall, a small side table on the right holding a celadon vase with white blossoms and a warm glowing paper lantern, green leaves hanging by the window; cinematic soft light, shallow depth of field, crisp detail in satin, silver jewelry, wood carving and skin texture, striking contrast of silver-white and emerald against deep red, no text, no watermark.",
+        "negative": "blurry face, deformed hands, deformed feet, extra fingers, extra toes, distorted anatomy, asymmetrical eyes, plastic skin, heavy makeup, harsh flash, flat lighting, cluttered background, modern clothing, cartoon, flat illustration, text, watermark, logo, low resolution"
       },
       "generation": {
-        "model": "",
-        "params": {},
+        "model": "AI 图像生成",
+        "params": {
+          "aspectRatio": "7:4",
+          "style": "半写实国风3D人像"
+        },
         "extra": {}
       },
       "media": {
         "kind": "image",
-        "alt": "待解析图片 · 12月25日 10:41",
+        "alt": "银发翠冠 · 红木榻上窗影舒展",
         "poster": "",
         "durationSec": null,
         "mime": "image/webp",
@@ -43,9 +50,8 @@
         "license": ""
       },
       "createdAt": "2026-12-25T02:41:11.869Z",
-      "updatedAt": "2026-12-25T02:41:11.869Z",
+      "updatedAt": "2026-12-25T02:43:05.000Z",
       "extra": {
-        "pendingAnalysis": true,
         "originalFilename": "LocModel_1798123256923_1.png"
       }
     },
